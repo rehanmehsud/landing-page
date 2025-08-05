@@ -1,0 +1,308 @@
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        body{
+            padding-bottom: 50px;
+        }
+        .header{
+            background-color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .logo>img{
+            width: 190px;
+            height: 40px;
+            position: relative;
+            left: 10px;
+            border-right: 1px solid rgb(185, 176, 176);
+        
+        }
+        .menu{
+            position: relative;
+            left: 50px;
+            top: 20px;
+            bottom: -5px;
+        }
+        .menu>ul>li{
+            display: inline;
+            list-style: none;
+            margin: 15px;
+        }
+        .menu>ul>li:hover{
+            color: green;
+        }
+        .dropdown{
+            width: 20px;
+            color: green;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .dropdown>option:hover{
+            color: white;
+            background-color: green;
+        }
+        .container1{
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            margin: 0px 0px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding-bottom: 70px;
+            padding-top: 70px;
+            
+        }
+        .content{
+            display: inline;
+            padding: 30px 30px;
+            margin-right: 70px;
+        }
+        h2{
+            color: green;
+            font-size: 40px;
+            font-family: monospace;
+            padding-top: 40px;
+            padding-left: 20px;
+        }
+        p{
+            justify-content: center;
+            width: 350px;
+            text-decoration: none;
+            font-size: 20px;
+            padding-left: 20px;
+            padding-top: 10px;
+            color: rgb(182, 179, 179);
+        }
+        .image{
+            display: inline;
+            /* position: relative;
+            top: -300px;
+            left: 600px; */
+        }
+
+        .image>img{
+            width: 400px;
+            height: 400px;
+        }
+        .container2{
+           align-items: center;
+            justify-content: center;
+            display: flex;
+            margin: 0px 0px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding-bottom: 50px; 
+        }
+        .image2>img{
+            width: 400px;
+            height: 400px;
+        }
+        .conatainer3{
+            padding-top: 70px;
+            padding-bottom: 50px;
+           align-items: center;
+           justify-content: center;
+           display: inline-block;
+           margin: 0px 0px;
+           box-sizing: border-box;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .conatainer3>img{
+            border-radius: 50%;
+            width: 250px;
+            height: 300px;
+            margin-top: 20px;
+            position: relative;
+            left: 40%;
+            
+        }
+        .conatainer3>h1{
+            color: green;
+            font-size: 60px;
+            padding-left: 150px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+        }
+        .conatainer3>p{
+            width: 70%;
+            position: relative;
+            left: 150px;
+            top: 10px;
+            text-align: justify;
+            text-align: center;
+            padding-bottom: 70px;
+        }
+        .container4{
+            display: flex;
+            margin: 0px 0px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .card{
+            width: 250px;
+            height: 250px;
+            border-radius: 12px;
+            background-color: rgb(241, 236, 236);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            padding: 10px 10px;
+            margin: 10px 10px;
+            transition: transform 0.8s ease;
+        }
+        .card>img{
+            width: 250px;
+            height: 210px;
+            border-radius: 12px;
+        }
+        .card>h6{
+            font-weight: bold;
+            font-size: large;
+            text-decoration: none;
+            text-transform: capitalize;
+            text-align: center;
+        }
+        .card:hover{
+            transform: scale(1.05);
+        }
+        .container5{
+            display: flex;
+            margin: 5px 5px;
+            align-items: center;
+            justify-content: center;
+            /* flex-wrap: wrap; */
+            margin-top: 250px;
+             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .imageleft{
+            position: relative;
+            left: 70px;    
+        }
+        .imageright{
+            position: relative;
+        }
+        /* .container5>h1{
+            text-align: center;
+            text-decoration: none;
+            font-size: 50px;
+            align-items: center;
+            color: green;
+            font-family: Arial, Helvetica, sans-serif;
+        } */
+        .container6{
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            padding-left: 300px;
+            padding-top: 50px;
+            padding-right: 300px;
+            padding-bottom: 50px;
+        }
+        .container6>form{
+            color: rgb(158, 158, 158);
+            text-align: left;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            border: 1px solid grey;
+            border-bottom: none;
+            border-top: none;
+            width: 300px;
+            padding-left: 150px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            padding-top: 20px;
+            padding-bottom: 20px;
+            border-radius: 5px;
+
+        }
+        .container6>form>h3{
+            color: rgb(99, 98, 97);
+            font-weight: bold;
+        }
+        .container6>form>button{
+            color: white;
+            background-color: green;
+            align-items: center;
+            padding: 5px 5px;
+            width: 175px;
+            border-radius: 3px;
+        }
+        .container6>form>button:hover{
+            color: green;
+            background-color: white;
+        }
+        .footer{
+            
+            background-color:white;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .company{
+            padding-top: 25px;
+            padding-bottom: 15px;
+            position: relative;
+            left: 170px; 
+        }
+        .company>h5{
+            font-weight: 700;
+            font-size: large;
+            color: rgb(35, 59, 35);
+        }
+        .company>ul>li{
+            list-style: none;
+            text-decoration: none;
+            color: green;
+            padding-top: 5px;
+        }
+        .company>ul>li:hover{
+            color: rgb(35, 51, 35);
+        }
+        .detail{
+            padding-top: 25px;
+            position: relative;
+            left: 370px;
+        }
+        .detail>h5{
+            font-weight: 700;
+            font-size: large;
+            color: rgb(35, 59, 35);
+
+        }
+        .detail>ul>li{
+            list-style: none;
+            text-decoration: none;
+            color: green;
+            padding-top: 5px;
+        }
+        .detail>ul>li:hover{
+            color: rgb(35, 51, 35);
+        }
+        .logo2>img{
+            width: 200px;
+            height: 55px;
+            position: relative;
+            left: 50px;
+            top: 50px;
+        }
+        .icons{
+            /* border: 1px solid black; */
+            position: absolute;
+            top: 667%;
+            width: 100%;
+            background-color: rgb(200, 233, 200);
+            
+
+        }
+        .icons>i{
+            position: relative;
+            left: 800px;
+            font-size: 30px;
+            /* padding-top: 5px;
+            padding-bottom: 5px; */
+            margin: 5px;
+        }
+        .icons>i:hover{
+            color: green;
+        }
